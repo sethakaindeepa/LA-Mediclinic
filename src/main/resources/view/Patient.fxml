@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="670.0" prefWidth="1200.0" style="-fx-background-color: #d20ef0;" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="lk.ijse.mediclinic.controller.PatientController">
+    <children>
+        <Label layoutX="32.0" layoutY="77.0" prefHeight="29.0" prefWidth="160.0" text="Patient ID">
+            <font>
+                <Font name="System Bold" size="14.0" />
+            </font>
+        </Label>
+        <TextField fx:id="patientID" layoutX="215.0" layoutY="79.0" onKeyPressed="#handleSearchPatient" prefHeight="25.0" prefWidth="391.0" />
+        <Label layoutX="26.0" layoutY="132.0" text="Patient's Name">
+            <font>
+                <Font name="System Bold" size="14.0" />
+            </font>
+        </Label>
+        <TextField fx:id="patientName" layoutX="215.0" layoutY="117.0" prefHeight="25.0" prefWidth="391.0" />
+        <Label layoutX="26.0" layoutY="176.0" text="Patient's Address">
+            <font>
+                <Font name="System Bold" size="14.0" />
+            </font>
+        </Label>
+        <TextArea fx:id="patientAddress" layoutX="215.0" layoutY="163.0" prefHeight="45.0" prefWidth="391.0" />
+        <Label layoutX="30.0" layoutY="239.0" text="NIC">
+            <font>
+                <Font name="System Bold" size="14.0" />
+            </font>
+        </Label>
+        <TextField fx:id="patientNIC" layoutX="215.0" layoutY="236.0" prefHeight="25.0" prefWidth="391.0" />
+        <Label layoutX="30.0" layoutY="277.0" text="Contact No.">
+            <font>
+                <Font name="System Bold" size="14.0" />
+            </font>
+        </Label>
+        <TextField fx:id="patientContact" layoutX="215.0" layoutY="274.0" prefHeight="25.0" prefWidth="391.0" />
+        <TextField fx:id="patientEmail" layoutX="215.0" layoutY="319.0" prefHeight="25.0" prefWidth="391.0" />
+        <Button fx:id="savePatient" layoutX="350.0" layoutY="394.0" mnemonicParsing="false" onAction="#handleSavePatient" prefHeight="25.0" prefWidth="55.0" style="-fx-background-color: Green;" text="Save">
+            <font>
+                <Font name="System Bold" size="14.0" />
+            </font>
+        </Button>
+        <Button fx:id="patientUpdate" layoutX="442.0" layoutY="394.0" mnemonicParsing="false" onAction="#handleUpdatePatient" style="-fx-background-color: Blue;" text="Update">
+            <font>
+                <Font name="System Bold" size="14.0" />
+            </font>
+        </Button>
+        <Button fx:id="deletePatient" layoutX="544.0" layoutY="394.0" mnemonicParsing="false" onAction="#handleDeletePatient" style="-fx-background-color: Red;" text="Delete">
+            <font>
+                <Font name="System Bold" size="14.0" />
+            </font>
+        </Button>
+        <Button fx:id="patientReset" layoutX="624.0" layoutY="394.0" mnemonicParsing="false" onAction="#handleResetPatient" style="-fx-background-color: Yellow;" text="Reset">
+            <font>
+                <Font name="System Bold" size="14.0" />
+            </font>
+        </Button>
+        <Label layoutX="24.0" layoutY="322.0" text="Email">
+            <font>
+                <Font name="System Bold" size="14.0" />
+            </font>
+        </Label>
+        <Button layoutX="720.0" layoutY="396.0" mnemonicParsing="false" onAction="#handlePrintPatient" style="-fx-background-color: orange;" text="Print">
+            <font>
+                <Font name="System Bold" size="14.0" />
+            </font>
+        </Button>
+        <ImageView fitHeight="294.0" fitWidth="531.0" layoutX="631.0" layoutY="82.0" pickOnBounds="true" preserveRatio="true">
+            <image>
+                <Image url="@../patient manage image.jpg" />
+            </image>
+        </ImageView>
+        <Label alignment="CENTER" layoutY="-2.0" prefHeight="25.0" prefWidth="1200.0" style="-fx-background-color: Purple;" text="Patient Details" textFill="#f6f5f5">
+            <font>
+                <Font size="36.0" />
+            </font>
+        </Label>
+    </children>
+</AnchorPane>

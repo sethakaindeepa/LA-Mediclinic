@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="670.0" prefWidth="1200.0" style="-fx-background-color: #42f5c5;" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="lk.ijse.mediclinic.controller.TokenController">
+    <children>
+        <Label layoutX="72.0" layoutY="115.0" text="Token_id">
+            <font>
+                <Font name="System Bold" size="14.0" />
+            </font>
+        </Label>
+        <TextField fx:id="token_id" layoutX="296.0" layoutY="112.0" onKeyPressed="#handleSearchToken" prefHeight="25.0" prefWidth="455.0" />
+        <Label layoutX="68.0" layoutY="241.0" text="Appointment_id">
+            <font>
+                <Font name="System Bold" size="14.0" />
+            </font>
+        </Label>
+        <TextField fx:id="appointment_id" layoutX="296.0" layoutY="238.0" prefHeight="25.0" prefWidth="455.0" />
+        <Label layoutX="72.0" layoutY="176.0" text="Token_number">
+            <font>
+                <Font name="System Bold" size="14.0" />
+            </font>
+        </Label>
+        <TextField fx:id="token_number" layoutX="296.0" layoutY="173.0" prefHeight="25.0" prefWidth="455.0" />
+        <Button layoutX="425.0" layoutY="292.0" mnemonicParsing="false" onAction="#handleSaveToken" prefHeight="25.0" prefWidth="59.0" style="-fx-background-color: Green;" text="Save">
+            <font>
+                <Font name="System Bold" size="14.0" />
+            </font>
+        </Button>
+        <Button layoutX="524.0" layoutY="294.0" mnemonicParsing="false" onAction="#handleUpdateToken" style="-fx-background-color: Blue;" text="Update">
+            <font>
+                <Font name="System Bold" size="14.0" />
+            </font>
+        </Button>
+        <Button layoutX="627.0" layoutY="296.0" mnemonicParsing="false" onAction="#handleDeleteToken" style="-fx-background-color: Red;" text="Delete">
+            <font>
+                <Font name="System Bold" size="14.0" />
+            </font>
+        </Button>
+        <Button layoutX="726.0" layoutY="294.0" mnemonicParsing="false" onAction="#handleResetToken" style="-fx-background-color: Yellow;" text="Reset">
+            <font>
+                <Font name="System Bold" size="14.0" />
+            </font>
+        </Button>
+        <TableView fx:id="tblToken" layoutX="218.0" layoutY="367.0" prefHeight="200.0" prefWidth="362.0">
+            <columns>
+                <TableColumn fx:id="colToken_id" prefWidth="112.00007629394531" text="token_id" />
+                <TableColumn fx:id="colToken_number" prefWidth="118.6666259765625" text="token_number" />
+                <TableColumn fx:id="colAppointment_id" prefWidth="128.66665649414062" text="appointment_id" />
+            </columns>
+        </TableView>
+        <Label alignment="CENTER" layoutY="1.0" prefHeight="54.0" prefWidth="1200.0" style="-fx-background-color: #05f75e;" text="Token" textFill="#fbf4f4">
+            <font>
+                <Font size="36.0" />
+            </font>
+        </Label>
+    </children>
+</AnchorPane>

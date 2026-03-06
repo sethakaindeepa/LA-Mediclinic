@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="670.0" prefWidth="1200.0" style="-fx-background-color: #0a8efa;" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="lk.ijse.mediclinic.controller.AppointmentViewController">
+    <children>
+        <Label layoutX="619.0" layoutY="232.0" prefHeight="5.0" prefWidth="28.0" />
+        <TableView fx:id="tblAppointment" layoutX="19.0" layoutY="70.0" prefHeight="578.0" prefWidth="759.0">
+            <columns>
+                <TableColumn fx:id="colAppId" prefWidth="100.0" text="Appointment ID" />
+                <TableColumn fx:id="colPatId" prefWidth="90.66665649414062" text="Patient ID" />
+                <TableColumn fx:id="colDocId" prefWidth="73.33331298828125" text="Doctor ID" />
+                <TableColumn fx:id="colRecId" prefWidth="105.33331298828125" text="Receptionist ID" />
+                <TableColumn fx:id="colDate" prefWidth="93.99993896484375" text="Date" />
+                <TableColumn fx:id="colTime" prefWidth="91.33331298828125" text="Time" />
+                <TableColumn fx:id="colStatus" prefWidth="104.0" text="Status" />
+                <TableColumn fx:id="colIsPaid" prefWidth="99.33333333333337" text="isPaid" />
+            </columns>
+        </TableView>
+        <Label alignment="CENTER" layoutY="-2.0" prefHeight="24.0" prefWidth="1200.0" style="-fx-background-color: Blue;" text="View Appointments" textFill="#fbf5f5">
+            <font>
+                <Font size="36.0" />
+            </font>
+        </Label>
+    </children>
+</AnchorPane>

@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<BorderPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="600.0" prefWidth="1430.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="lk.ijse.mediclinic.controller.LayoutController">
+   <left>
+      <VBox prefHeight="800.0" prefWidth="230.0" style="-fx-background-color: #1E3A8A;" BorderPane.alignment="CENTER">
+         <children>
+            <ImageView fitHeight="144.0" fitWidth="200.0" pickOnBounds="true" preserveRatio="true">
+               <VBox.margin>
+                  <Insets left="15.0" top="10.0" />
+               </VBox.margin>
+               <image>
+                  <Image url="@../lk.ijse.images/Doctor.png" />
+               </image>
+            </ImageView>
+            <Button fx:id="homepage" mnemonicParsing="false" onAction="#openDashboard" style="-fx-background-color: Yellow;" text="🏠 Home" textFill="#1b0202">
+               <VBox.margin>
+                  <Insets left="30.0" top="20.0" />
+               </VBox.margin>
+               <font>
+                  <Font name="System Bold" size="14.0" />
+               </font>
+            </Button>
+            <Button fx:id="scheduled" mnemonicParsing="false" onAction="#viewAppointments" style="-fx-background-color: Yellow;" text="📅 Scheduled">
+               <VBox.margin>
+                  <Insets left="30.0" top="20.0" />
+               </VBox.margin>
+               <font>
+                  <Font name="System Bold" size="14.0" />
+               </font>
+            </Button>
+            <Button fx:id="availability" mnemonicParsing="false" onAction="#checkAvailability" style="-fx-background-color: Yellow;" text="⏱ Availability">
+               <VBox.margin>
+                  <Insets left="30.0" top="20.0" />
+               </VBox.margin>
+               <font>
+                  <Font name="System Bold" size="14.0" />
+               </font>
+            </Button>
+            <Button fx:id="register" mnemonicParsing="false" onAction="#registerOnhand" style="-fx-background-color: Yellow;" text="📝 Register">
+               <VBox.margin>
+                  <Insets left="30.0" top="20.0" />
+               </VBox.margin>
+               <font>
+                  <Font name="System Bold" size="14.0" />
+               </font>
+            </Button>
+            <Button fx:id="appointments" mnemonicParsing="false" onAction="#manageAppointments" style="-fx-background-color: Yellow;" text="📋 Appointments">
+               <VBox.margin>
+                  <Insets left="30.0" top="20.0" />
+               </VBox.margin>
+               <font>
+                  <Font name="System Bold" size="14.0" />
+               </font>
+            </Button>
+            <Button fx:id="payment" mnemonicParsing="false" onAction="#managePayment" style="-fx-background-color: Yellow;" text="💳 Payments">
+               <VBox.margin>
+                  <Insets left="30.0" top="20.0" />
+               </VBox.margin>
+               <font>
+                  <Font name="System Bold" size="14.0" />
+               </font>
+            </Button>
+            <Button fx:id="rooms" mnemonicParsing="false" onAction="#manageRooms" style="-fx-background-color: Yellow;" text="🛏 Room">
+               <VBox.margin>
+                  <Insets left="30.0" top="20.0" />
+               </VBox.margin>
+               <font>
+                  <Font name="System Bold" size="14.0" />
+               </font>
+            </Button>
+            <Button fx:id="tokens" mnemonicParsing="false" onAction="#manageTokens" style="-fx-background-color: Yellow;" text="🎫 Token">
+               <VBox.margin>
+                  <Insets left="30.0" top="20.0" />
+               </VBox.margin>
+               <font>
+                  <Font name="System Bold" size="14.0" />
+               </font>
+            </Button>
+            <Button fx:id="notifications" mnemonicParsing="false" onAction="#manageNotifications" style="-fx-background-color: yellow;" text="🔔 Notifications">
+               <VBox.margin>
+                  <Insets left="30.0" top="20.0" />
+               </VBox.margin>
+               <font>
+                  <Font name="System Bold" size="14.0" />
+               </font>
+            </Button>
+         </children>
+      </VBox>
+   </left>
+   <center>
+      <AnchorPane fx:id="mainContent" prefHeight="600.0" prefWidth="1200.0" BorderPane.alignment="CENTER" />
+   </center>
+</BorderPane>
